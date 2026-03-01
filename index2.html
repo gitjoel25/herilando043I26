@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPORT CYCLISME </title>
+    <style>
+        *{
+   margin: 0;
+   padding: 0;
+
+
+}
+.main{
+    width: 100%;
+    background: linear-gradient(to top ,  rgba(0,0,0,0.5)50%,rgba(0,0,0,0.5)50%),url(sary.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 109vh;
+}
+.navbar{
+    width: 1200px;
+    height: 75px;
+    margin: auto;
+
+}
+.icon{
+    width: 200px;
+    float: left;
+    height: 70px;
+}
+.logo{
+    color: aliceblue;
+    font-size: 35px;
+    font-family: Arial;
+    padding-left: 20px;
+    float: left;
+    padding-top: 10px;
+      animation: floatWord 4s ease-in-out infinite;
+    transition: 0.4s ease;
+
+}
+.menu{
+
+    width: 400px;
+    float: left;
+    height: 70px;
+
+}
+ul{
+    color: #fff;
+    float: left;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial;
+}
+ul li{
+    list-style: none;
+    margin-left:62px;
+    margin-top: 27px;
+    font-size: 14px;
+}
+ul li a{
+    text-decoration: none;
+    font-family: Arial;
+    font-weight: bold;
+    transition: 0.4s ease-in-out;
+    color: #fff;
+    
+}
+
+ul li a:hover{
+    color: rgb(221, 161, 112);
+    
+}
+.search{
+    width: 330px;
+    float: left;
+    margin-left: 270px;
+}
+.srch:hover{ background-color: #fff;}
+
+
+.srch{
+    font-family: 'Times New Roman';
+    width: 200px;
+    height: 40px;
+    background: transparent;
+    border: 1px solid orangered;
+    margin-top: 13px;
+    color: white;
+    border-right: none;
+    font-size: 16px;
+    float: left;
+    padding: 10px;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+
+}
+.btn{
+    width: 100px;
+    height: 40px;
+    background-color: orange;
+    border: 2px solid orange;
+    margin-top: 13px;
+    color: #fff;
+    font-size: 15px;
+    border-bottom-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+
+
+}
+.btn:focus{
+    outline: none;
+
+}
+.srch:focus{
+    outline: none;
+}
+
+.contenut{
+    width: 1200px;
+    height: auto;
+    margin: auto;
+    color: #fff;
+    position: relative;
+
+
+
+}
+.contenut.par{
+    padding-left: 20px;
+    padding-bottom: 25px;
+    font-family: Arial;
+    letter-spacing: 1.2px;
+    line-height: 30px;
+
+}
+.contenut h1{
+    font-family: 'Times New Roman';
+    font-size: 50px;
+    padding-left: 20px;
+    margin-top: 9%;
+    letter-spacing: 2px;
+}
+.contenut .joel{
+    width: 160px;
+    height: 40px;
+    background: #ff7200;
+    border: none;
+    margin-left: 500px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: 0.6s ease;
+
+}
+.contenut .joel a{
+    text-decoration: none;
+    color: black;
+    transition: .3s ease;
+    font-weight:bolder;
+    
+
+}
+.joel:hover{
+    background-color: #fff;
+}
+.contenut span{
+    color:#ff7200;
+    font-size: 65px;
+
+}
+
+.forme{
+    width: 250px;
+    height: 380px;
+    background: linear-gradient(to top,rgba(0,0,0,0.8)50%,rgba(0,0,0,0.8)50%);
+    position:absolute;
+    top: -20px;
+    left: 870px;
+    border-radius: 10px;
+    padding: 25px;
+    
+
+}
+.forme h2{
+    width: 220px;
+    font-family: sans-serif;
+    text-align: center;
+    color:#ff7200;
+    font-size: 22px;
+    background-color: #fff;
+    border-radius: 10px;
+    margin: 2px;
+    padding: 8px;
+
+}
+.forme input{
+     width: 240px;
+     height: 35px;
+     background: transparent;
+     border-bottom: 1px solid #ff7200;
+     border-top: none;
+     border-right: none;
+     border-left: none;
+     color: #fff;
+     font-size: 15px;
+     letter-spacing: 1px;
+     margin-top: 30px;
+     font-family: sans-serif;
+     
+
+}
+.forme input:focus{
+    outline: none;
+
+}
+::placeholder{
+    color:#fff;
+    font-family: Arial;
+}
+.btnn{
+
+    width: 240px;
+    height: 40px;
+    background: #ff7200;
+    border: none;
+    font-size: 18px;
+    margin-top: 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    color: #fff;
+    transition: 0.4s ease;
+
+}
+.btnn:hover{
+   background: #fff;
+   color: #ff7200;
+
+}
+.btnn a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+.forme.link{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    padding-top: 20px;
+    text-align: center;
+
+}
+.forme .link a{
+    text-decoration: none;
+    color: #ff7200;
+    
+    
+
+}
+.vody a{
+    text-align: right;
+    color: #ff7200;
+    text-decoration: none;
+}
+.fory{
+    padding-top: 45px;
+    padding-bottom: 30px;
+    text-align: center;
+    font-size: bold;
+}
+/*.icone a{ 
+    text-decoration: none;
+    color:#fff ;
+}
+.icone ion-icon{
+    color: #fff;
+    font-size: 30px;
+    padding-left: 14px;
+    padding-top: 5px;
+    transition: .3 ease;
+}
+.icone ion-icon:hover{
+    color: #ff7200;
+}*/
+@keyframes floatWord {
+    0%{
+        transform: translateY(0);
+    }
+    50%{
+        transform: translateY(-2.4rem);
+    }
+    100%{
+        transform: translateY(0);
+    }
+    
+}
+
+    </style>
+</head>
+<body>
+    
+    <div class="main">
+        
+        <div class="navbar">
+            <div class="icon">
+                <h2 class="logo">PASSION CYCISME</h2>
+
+            </div>
+            <div class="menu">
+                 <ul>
+                    
+                    <li><a href="index.html">ACCEUILLE</a></li>
+                    <li><a href="index.html">APROPOS</a></li>
+                    <li><a href="index.html">COMPETENCES</a></li>
+                    <li><a href="index.html">projet</a></li>
+                    <li><a href="index.html">CONTACT</a></li>
+                    
+                 </ul>
+            </div>
+            <div class="search">
+               <!--<input  class="srch" type="search" name=""  placeholder="taper un texte">t
+                <a href="#"><button class="btn">search</button></a>-->
+            </div>
+        </div>
+        <div class="contenut">
+            <h1>BIENVENU SUR PASSION <br><span>CYCISME</span><br>VIVEZ LA VITESSE  <BR>ET L'ADRENALINE</h1>
+            <p class="par"> le cyclisme est un sport qui combine endurence ,strategie et passion.<br><em>permettant aux athletes de repousser leurs limites tout en decouvrant la beaute des parcours naturels et urbains</em> <br>Imagner la vitesse du vent sur votre visage ,l'adrenaline d'une descente vertigineus <br>
+                 et la fierte d'atteindre un sommet apres un effort intense.</p>
+            <button class="joel"><a href="index.html">retour a page d'acceuille</a></button> 
+            <div class="forme">
+                <h2>entrer votre email pour s'inscrire </h2>
+                <input type="email" name="email" placeholder="entrer votre email">
+                <input type="password" name="" placeholder="entrer votre mot de passe">
+                <button class="btnn"> <a href="#">connecter</a></button>
+
+                <p class="link">vous n'avez pas de compte</p>
+                <p class="vody"><a href="#">signer ici </a></p>
+                <p class="fory">se connecter avec</p>
+               <!--<div class="icone">
+                    <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-google"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-skype"></ion-icon></a>
+                </div>-->
+
+            </div>
+        </div>
+    </div>
+   <!-- <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>-->
+
+    
+        
+    
+</body>
+</html>
